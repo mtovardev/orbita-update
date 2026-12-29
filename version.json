@@ -1,14 +1,12 @@
 {
-    "version":  "1.0.5",
-    "buildNumber":  6,
+    "version":  "1.0.6",
+    "buildNumber":  7,
     "apkUrl":  "https://github.com/mtovardev/orbita-update/raw/main/orbita-latest.apk",
-    "sha256":  "cfe347a786cf9f4b131012f41af02e40b154fe32cce60ce4941af3f9e3a762aa",
-    "sizeLabel":  "56.4 MB",
+    "sha256":  "624272e7c5c7dffde1ecabfe421970319a89cf380906d39ae531cfdf6a3fbca9",
+    "sizeLabel":  "56.5 MB",
     "mandatory":  false,
     "notes":  [
-                  "Campana de notificaciones con contador y bandeja en Explorar.",
-                  "Notificaciones push en Android dentro y fuera de la app (PayPal, retiros, salas, mensajes y actualizaciones).",
-                  "Correccion de tarjeta duplicada en Mi Perfil."
+                  "Corrección crítica de arranque en Android.,Permisos automáticos de notificaciones y contactos al entrar.,Descubre contactos del celular que ya están en Órbita.,Teléfono opcional en registro y edición de perfil."
               ],
-    "publishedAt":  "2026-12-29T20:08:53.7791659Z"
+    "publishedAt":  "2026-12-29T20:32:14.3877850Z"
 }
