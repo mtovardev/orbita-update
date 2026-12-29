@@ -1,15 +1,14 @@
 {
-    "version":  "1.0.4",
-    "buildNumber":  5,
+    "version":  "1.0.5",
+    "buildNumber":  6,
     "apkUrl":  "https://github.com/mtovardev/orbita-update/raw/main/orbita-latest.apk",
-    "sha256":  "4891542a8741593b5d8906db21dca89b26f56bc91099fd41f7271b34b4c2b5ff",
-    "sizeLabel":  "56.3 MB",
+    "sha256":  "cfe347a786cf9f4b131012f41af02e40b154fe32cce60ce4941af3f9e3a762aa",
+    "sizeLabel":  "56.4 MB",
     "mandatory":  false,
     "notes":  [
-                  "Burbujas de chat compactas a la derecha/izquierda y audios centrados.",
-                  "Borrar mensajes/archivos enviados si aun no los han visto.",
-                  "Videos mas grandes sin afectar cuota de base de datos.",
-                  "Abrir, cerrar con clave o eliminar salas propias y codigo de afiliado sin limite."
+                  "Campana de notificaciones con contador y bandeja en Explorar.",
+                  "Notificaciones push en Android dentro y fuera de la app (PayPal, retiros, salas, mensajes y actualizaciones).",
+                  "Correccion de tarjeta duplicada en Mi Perfil."
               ],
-    "publishedAt":  "2026-12-29T19:05:58.3813941Z"
+    "publishedAt":  "2026-12-29T20:08:53.7791659Z"
 }
