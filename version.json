@@ -1,12 +1,15 @@
 {
-    "version":  "1.0.1",
-    "buildNumber":  2,
+    "version":  "1.0.2",
+    "buildNumber":  3,
     "apkUrl":  "https://github.com/mtovardev/orbita-update/raw/main/orbita-latest.apk",
-    "sha256":  "76d491057a99ecff35ada31e6014ae7100e52a2eead79a67c37f5a01d2da965f",
-    "sizeLabel":  "56 MB",
+    "sha256":  "58684653917703c0b7fc6353e5d86cb277880a55c29e3e4816c196b3db5211c4",
+    "sizeLabel":  "56.9 MB",
     "mandatory":  false,
     "notes":  [
-                  "Conectado en vivo a Vercel + Neon PostgreSQL"
+                  "Cuentas y salas 100% reales en Neon PostgreSQL (sin demo).",
+                  "Checkout oficial PayPal, apoyo voluntario y regreso automatico a la app.",
+                  "Sistema de afiliados en registro y perfil (+15 cr / +10 cr, no pay-to-win).",
+                  "Adjuntos multimedia, notas de voz en vivo, reglas +18 y Panel Admin."
               ],
-    "publishedAt":  "2026-12-29T16:22:42.1078906Z"
+    "publishedAt":  "2026-12-29T17:55:21.9707489Z"
 }
