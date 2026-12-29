@@ -1,15 +1,15 @@
 {
-    "version":  "1.0.2",
-    "buildNumber":  3,
+    "version":  "1.0.3",
+    "buildNumber":  4,
     "apkUrl":  "https://github.com/mtovardev/orbita-update/raw/main/orbita-latest.apk",
-    "sha256":  "58684653917703c0b7fc6353e5d86cb277880a55c29e3e4816c196b3db5211c4",
-    "sizeLabel":  "56.9 MB",
+    "sha256":  "025cc2a9904c4487b6905a1ccccc7aa131cc24b88ac61eb1ce725d3c5757cb92",
+    "sizeLabel":  "56 MB",
     "mandatory":  false,
     "notes":  [
-                  "Cuentas y salas 100% reales en Neon PostgreSQL (sin demo).",
-                  "Checkout oficial PayPal, apoyo voluntario y regreso automatico a la app.",
-                  "Sistema de afiliados en registro y perfil (+15 cr / +10 cr, no pay-to-win).",
-                  "Adjuntos multimedia, notas de voz en vivo, reglas +18 y Panel Admin."
+                  "Loader inicial 3 veces mas fluido y ligero.",
+                  "Terminos y Condiciones, Privacidad y Proteccion al Consumidor.",
+                  "Casilla interactiva clara en el registro y creditos Old Studio.",
+                  "Textos mas limpios en Perfil y actualizaciones."
               ],
-    "publishedAt":  "2026-12-29T17:55:21.9707489Z"
+    "publishedAt":  "2026-12-29T18:12:43.4436746Z"
 }
