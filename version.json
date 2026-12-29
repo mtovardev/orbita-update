@@ -1,15 +1,15 @@
 {
-    "version":  "1.0.3",
-    "buildNumber":  4,
+    "version":  "1.0.4",
+    "buildNumber":  5,
     "apkUrl":  "https://github.com/mtovardev/orbita-update/raw/main/orbita-latest.apk",
-    "sha256":  "025cc2a9904c4487b6905a1ccccc7aa131cc24b88ac61eb1ce725d3c5757cb92",
-    "sizeLabel":  "56 MB",
+    "sha256":  "4891542a8741593b5d8906db21dca89b26f56bc91099fd41f7271b34b4c2b5ff",
+    "sizeLabel":  "56.3 MB",
     "mandatory":  false,
     "notes":  [
-                  "Loader inicial 3 veces mas fluido y ligero.",
-                  "Terminos y Condiciones, Privacidad y Proteccion al Consumidor.",
-                  "Casilla interactiva clara en el registro y creditos Old Studio.",
-                  "Textos mas limpios en Perfil y actualizaciones."
+                  "Burbujas de chat compactas a la derecha/izquierda y audios centrados.",
+                  "Borrar mensajes/archivos enviados si aun no los han visto.",
+                  "Videos mas grandes sin afectar cuota de base de datos.",
+                  "Abrir, cerrar con clave o eliminar salas propias y codigo de afiliado sin limite."
               ],
-    "publishedAt":  "2026-12-29T18:12:43.4436746Z"
+    "publishedAt":  "2026-12-29T19:05:58.3813941Z"
 }
