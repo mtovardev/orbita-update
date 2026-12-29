@@ -1,0 +1,13 @@
+{
+    "version":  "1.0.0",
+    "buildNumber":  1,
+    "apkUrl":  "https://github.com/mtovardev/orbita-update/raw/main/orbita-latest.apk",
+    "sha256":  "1d997895a720c42eef25a36d0ab8346459d8e8d3f5766a7bd50338a416bae67f",
+    "sizeLabel":  "55.9 MB",
+    "mandatory":  false,
+    "notes":  [
+                  "Lanzamiento inicial de Orbita (v1.0.0).",
+                  "Salas de libre albedrio, VIP, chats directos, regalos con particulas y panel de anfitrion."
+              ],
+    "publishedAt":  "2026-12-29T15:33:45.0020598Z"
+}
