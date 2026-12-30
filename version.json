@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.6",
-    "buildNumber":  7,
+    "version":  "1.0.7",
+    "buildNumber":  8,
     "apkUrl":  "https://github.com/mtovardev/orbita-update/raw/main/orbita-latest.apk",
-    "sha256":  "624272e7c5c7dffde1ecabfe421970319a89cf380906d39ae531cfdf6a3fbca9",
+    "sha256":  "ebb0633e37b97222566cedcf54855ebfe0ec80a1a753f1f51f41ba8ace482703",
     "sizeLabel":  "56.5 MB",
     "mandatory":  false,
     "notes":  [
-                  "Corrección crítica de arranque en Android.,Permisos automáticos de notificaciones y contactos al entrar.,Descubre contactos del celular que ya están en Órbita.,Teléfono opcional en registro y edición de perfil."
+                  "Lista completa de países (LATAM, EE. UU. y Europa) con buscador."
               ],
-    "publishedAt":  "2026-12-29T20:32:14.3877850Z"
+    "publishedAt":  "2026-12-30T13:14:06.7712736Z"
 }
