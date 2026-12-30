@@ -6,7 +6,11 @@
     "sizeLabel":  "56.5 MB",
     "mandatory":  false,
     "notes":  [
-                  "Lista completa de países (LATAM, EE. UU. y Europa) con buscador."
+                  "Lista completa de países (LATAM, EE. UU. y Europa) con buscador.",
+                  "Icono oficial de Órbita en notificaciones y sincronización rápida.",
+                  "Perfiles tocando avatares, lista de participantes y compartir en un toque.",
+                  "Responder mensajes, reacciones vectoriales, presencia real y escribiendo en vivo.",
+                  "Recuperación y cambio de contraseña, y cierre definitivo de cuenta."
               ],
     "publishedAt":  "2026-12-30T13:14:06.7712736Z"
 }
